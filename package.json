@@ -1,0 +1,58 @@
+{
+  "name": "dsh-esp32-workbench",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ESP32 workbench for DeepSeek Harness: a left-sidebar gallery of curated ESP32 hardware projects with screenshots, cost estimates, difficulty ratings, and video links.",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets/icon-180.png",
+    "data.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "esp32",
+    "hardware",
+    "gallery"
+  ],
+  "author": "Mujio-killer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mujio-killer/dsh-esp32-workbench.git"
+  },
+  "homepage": "https://github.com/Mujio-killer/dsh-esp32-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/Mujio-killer/dsh-esp32-workbench/issues"
+  },
+  "engines": {
+    "node": ">=18",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

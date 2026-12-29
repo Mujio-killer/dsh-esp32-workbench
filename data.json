@@ -1,0 +1,485 @@
+{
+  "updatedAt": "2026-12-29T03:27:44Z",
+  "items": [
+    {
+      "id": "kode-dot",
+      "title": "Kode Dot — 口袋里的 ESP32-P4 创客终端",
+      "blurb": "ESP32-P4 + C5 双芯、2.06 吋 AMOLED 触屏、NFC/红外与 20-pin 扩展，把创客工作台装进口袋。",
+      "intro": "Kode Dot 把 ESP32-P4 双核主控、ESP32-C5 无线协处理器、2.06 英寸 410×502 AMOLED 触屏、方向键与双按键、麦克风和扬声器、9 轴 IMU、NFC/RFID 与红外收发都塞进口袋，配 1000mAh 电池、32MB Flash、32MB PSRAM、microSD 和 20-pin 扩展头。KodeOS 与 SDK 开源，兼容 ESP-IDF、Arduino IDE 和 PlatformIO，还能加装 Maker、机器人、摄像头、Mesh 等模块，把代码直接变成能控制现实物件的小工具。项目在 Kickstarter 获得 16,193 名支持者认缴约 337 万美元，官网目前单机 $189，预计 2027 年 2 月发货。",
+      "url": "https://kode.diy/product/kode-dot",
+      "source": "Kode DIY",
+      "price": "$189",
+      "cost": "≈ $189（官方单机价）",
+      "costNote": "官网 2026-12 标价 $189；Maker/机器人模块 $18、摄像头模块 $29、Mesh 等 Pro 模块 $59、充电编程底座 $18 另购；页面预计 2027-02 发货，并提示暂不直邮中国。",
+      "difficulty": 3,
+      "difficultyNote": "成品开箱即用，装社区 App 或 AI 辅助写代码较易；自己接模块、写固件或做机器人项目要懂 ESP32 和外设。",
+      "media": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/1053/9837/0639/files/kode-dot-front-and-back.png?v=1797421519&width=1200",
+          "caption": "Kode Dot 正反面：2.06 英寸 AMOLED 触屏、方向键与双按键，背面带磁吸扩展触点"
+        }
+      ],
+      "video": "",
+      "tags": [
+        "开发板",
+        "创客工具",
+        "掌机"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "lilygo-t-deck-max",
+      "title": "LILYGO T-Deck Max — 带 4G 与 LoRa 的全键盘墨水屏终端",
+      "blurb": "黑莓式背光全键盘配 3.1 吋触控墨水屏，ESP32-S3 还集成 LoRa、4G LTE 与 GNSS。",
+      "intro": "LILYGO 把黑莓式背光机械键盘、3.1 英寸 320×240 触控电子纸和 ESP32-S3（16MB Flash、8MB PSRAM）装进口袋终端，内置 SX1262 LoRa、A7682E 4G LTE Cat.1、MIA-M10Q GNSS、BHI260AP AI IMU、ES8311 音频与 DRV2605 振感马达，配 1500mAh 电池和 TF 卡槽。它瞄准离线通信、户外定位、电子纸界面和便携工业控制，官方 Wiki 提供 Arduino、PlatformIO 以及墨水屏、键盘、LoRa、4G、GNSS 等示例固件。官方商城标价 $109.87；同时集成这么多总线，想全部调通并不只是刷个固件，文档也提醒墨水屏连续局部刷新 5 次后应全刷清除残影。",
+      "url": "https://lilygo.cc/products/t-deck-max",
+      "source": "LILYGO",
+      "price": "$109.87",
+      "cost": "≈ $109.87（官方商城价，约 ¥780）",
+      "costNote": "LILYGO 官方商城标价 US$109.87；4G 需自备 SIM 卡与流量，LoRa 频段/天线按地区选择，运费另计。",
+      "difficulty": 4,
+      "difficultyNote": "成品硬件可直接开机；同时调通墨水屏、键盘、LoRa、4G、GNSS 与天线切换涉及多个总线和供电域，还要处理墨水屏残影。",
+      "media": [
+        {
+          "src": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-max/index/image/t-deck-max-1.jpg",
+          "caption": "T-Deck Max 正反面：触控墨水屏、背光全键盘与透明背板"
+        },
+        {
+          "src": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-max/index/image/t-deck-max-info.jpg",
+          "caption": "官方规格卡：ESP32-S3、3.1 英寸电子纸、SX1262 LoRa 与 4G/GPS"
+        }
+      ],
+      "video": "https://www.youtube.com/watch?v=QYoC8_AWoQM",
+      "tags": [
+        "电子纸",
+        "掌机",
+        "开发板"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "pocketbyte",
+      "title": "PocketByte — 可换手柄、键盘的 ESP32-S3 模块化口袋电脑",
+      "blurb": "底部输入模块快换：游戏手柄、黑莓键盘、转盘各司其职，ESP32-S3 掌上电脑还能跑模拟器与自写 App。",
+      "intro": "PocketByte 是一台 2.8 英寸 320×240 IPS 掌上模块化电脑，底部输入模块可快速拆换成游戏手柄、黑莓式 QWERTY 键盘、iPod 风转盘或面包板，靠磁吸定位、引脚负责供电和数据。ESP32-S3 双核跑到 240MHz，配 8MB 内存、1500mAh 电池与最高 32GB microSD 卡槽，可跑 Retro-Go 模拟器、播放 MP3/WAV、用带同步功能的文本编辑器，并通过 Wi-Fi 社区 App Store 装应用。SDK、固件和桌面模拟器已开源，官方计划先推限量 DevKit，尚无正式售价，预计落在 $70–100。",
+      "url": "https://pocketbyte.co/",
+      "source": "PocketByte Technology",
+      "price": "$70–100（预计）",
+      "cost": "≈ $70–100（DevKit 预计价）",
+      "costNote": "官网 FAQ：尚无正式售价，官方预计 DevKit 价格在 $70–100；最终配置、运费与税费未公布，以正式发布为准。",
+      "difficulty": 3,
+      "difficultyNote": "成品面向开发者，刷社区应用和模拟器不难；写原生 C/C++ 应用或设计新输入模块要读 SDK、扩展口规范和 ESP32 资料。",
+      "media": [
+        {
+          "src": "https://pocketbyte.co/DevKitKeyboard.png",
+          "caption": "PocketByte 本体与可拆卸的键盘模块，底部模块靠磁吸和触点连接"
+        },
+        {
+          "src": "https://pocketbyte.co/backlit-gamepad.png",
+          "caption": "装上背光游戏手柄模块，PocketByte 变身为复古掌机"
+        }
+      ],
+      "video": "https://www.youtube.com/watch?v=K3hrEtXDh0w",
+      "tags": [
+        "掌机",
+        "开发板",
+        "创客工具"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "dockframe-breadboard-card",
+      "title": "DockFrame BreadBoard Card — 插进 USB-C 扩展坞的 XIAO ESP32-C5 开发卡",
+      "blurb": "随卡附带可拆的 XIAO ESP32-C5 与天线，插进 DockFrame 就多一块带保护电源轨的面包板开发板。",
+      "intro": "HW Media Lab 把 Seeed Studio XIAO 开发板做成一张 Framework Expansion Card 规格的工具卡：卡上带 USB-C 插头、顶部给 XIAO 用的 USB-C 口、0.1 英寸间距面包板母座与受保护的 3.3V/GND 电源轨，随卡附带一颗可拆卸的 XIAO ESP32-C5 及外置天线。载板本身没有 MCU 和射频，可更换其它 XIAO 模块；插进 DockFrame Hub 或兼容的 USB-C 主机后，可用 Arduino、ESP-IDF、MicroPython、CircuitPython 刷写和搭电路。XIAO ESP32-C5 支持 2.4/5GHz Wi-Fi 6、BLE 与 802.15.4，适合 Matter、Thread、Zigbee 小项目；官方计划以 CERN-OHL-S 和 MIT 开源软硬件，设计文件尚在准备公开。",
+      "url": "https://dockframe.com/",
+      "source": "DockFrame（HW Media Lab）/ SFF GEEK",
+      "price": "$119（BreadBoard Card 众筹价）",
+      "cost": "≈ $119（单卡众筹档，含 XIAO ESP32-C5）",
+      "costNote": "Crowd Supply 众筹档位：BreadBoard Card $119，含 XIAO ESP32-C5 与天线；DockFrame Hub $139、Maker Kit $369、Full Kit $399。官网称众筹已结束并接单，现订单预计 2027-06-08 发货，最终结算与运费以 Crowd Supply 为准。",
+      "difficulty": 2,
+      "difficultyNote": "插上即可当开发板，刷机工具沿用 Arduino/ESP-IDF；自己画扩展电路或更换 XIAO 时需核对引脚、输出限流和 CC 引脚限制。",
+      "media": [
+        {
+          "src": "https://hwlab.io/sites/default/files/2026-06/Dockframe%20%281700%20x%201080%20px%29%20%281%29.png",
+          "caption": "官方结构渲染：BreadBoard Card 与 DockFrame 扩展坞，XIAO 模块可插入卡上的母座"
+        },
+        {
+          "src": "https://hwlab.io/sites/default/files/styles/desktop/public/2026-11/breadboard-card-sockets.png?itok=SM5hoyX1",
+          "caption": "官方插座布局图：USB-C、XIAO 安装位、面包板母座与 3.3V/GND 电源座"
+        }
+      ],
+      "video": "https://www.youtube.com/watch?v=rgZlzCd0DUU",
+      "tags": [
+        "开发板",
+        "创客工具",
+        "开源硬件"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "token-monitor",
+      "title": "TokenMonitor — 追着 AI 编程助手用量的 ESP32-S3 桌面仪表",
+      "blurb": "4 吋 480×480 触控 IPS 实时显示 Claude Code、Codex、Antigravity 的配额、Token 与重置倒计时。",
+      "intro": "Fractal Manifold 做的桌面 ESP32-S3 仪表：4 英寸 480×480 IPS 触摸屏，实时显示 Claude Code、Codex CLI 和 Antigravity 的配额消耗、会话限制、Token 数、重置倒计时与估算费用。AI 凭据留在电脑上，由 Mac/Linux 上的开源本地 broker 读取 CLI 日志和额度，再经局域网安全地把结果送到屏幕，还提供 MCP 工具让 AI 助手配置 Wi-Fi、查看诊断日志和安装签名 OTA。发布时 Super Early Bird 众筹价 €99（限前 50 名，常规早鸟 €120），目标 2026 年 11 月发货，最终零售价以项目方后续公布为准。",
+      "url": "https://tokenmonitor.dev/",
+      "source": "Fractal Manifold / CNX Software",
+      "price": "€99 起（Super Early Bird）",
+      "cost": "≈ €99 起（早鸟众筹价）",
+      "costNote": "官网标注 Super Early Bird €99，限前 50 名，不含运费和税；CNX Software 报道常规早鸟 €120、当时目标 2026-11 发货，最终零售价与进度以项目方更新为准。",
+      "difficulty": 2,
+      "difficultyNote": "成品已预刷固件，免焊、插 USB-C 即可；额度同步需要在本机运行并配置开源 broker 与网络连接。",
+      "media": [
+        {
+          "src": "https://tokenmonitor.dev/assets/lead.jpg",
+          "caption": "TokenMonitor 立在桌面上，实时显示 AI 编程助手的配额与 Token 用量（官方图）"
+        },
+        {
+          "src": "https://www.cnx-software.com/wp-content/uploads/2026/08/TokenMonitor-supports-Claude-Code-Codex-Antigravity-and-customizable-dashboard-views.jpg",
+          "caption": "Claude Code、Codex、Antigravity 与自定义图表四种仪表盘界面（CNX Software）"
+        }
+      ],
+      "video": "",
+      "tags": [
+        "AI 硬件",
+        "桌面摆件"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "petoi-quaddle",
+      "title": "Petoi Quaddle — 双 ESP32-S3 可编程桌面机器狗",
+      "blurb": "4 舵机驱动的小型四足机器人，ESP32-S3 运动核加可选 AI 核，能走动、横移、听语音、识别手势并自己编程。",
+      "intro": "Petoi Quaddle 是一台面向实体 AI 与机器人学习的开源四足机器狗：4 个舵机各驱动一条腿，可小跑、横移、原地旋转、滑步，还会对触摸、声音和手势作出反应。运动核心是 ESP32-S3FN8，Buddy 和 Scout 增加第二颗 ESP32-S3R8 作为 AI 核，负责语音对话、智能家居与可选视觉，也支持换成 Raspberry Pi Zero 或用浏览器模拟器。它基于开源 OpenCat 固件，可用积木式编程、Python、C++ 开发，兼容 LEGO 与 3D 打印外壳；官网当前晚期众筹价 Builder Plus $154 起（MSRP $179），Buddy $189、Scout $229，预计 2027 年 1 月到货。",
+      "url": "https://www.petoi.com/pages/quaddle-educational-robot-kit",
+      "source": "Petoi / CNX Software",
+      "price": "$154 起（KS Late Pledge）",
+      "cost": "≈ $154 起（Builder Plus，MSRP $179）",
+      "costNote": "Petoi 官网现显示：Builder Plus $154（MSRP $179）、Buddy $189（$219）、Scout $229（$269）；这是众筹晚期认缴档，早期 KS 曾 $99 起，运费与税费另计，预计 2027-01 到货。",
+      "difficulty": 3,
+      "difficultyNote": "套件可装可玩，积木式、Python 上手不难；要做语音/视觉多模态、ROS 或自定义步态，需调舵机、传感器与 AI 核。",
+      "media": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0550/2015/9160/files/quaddle-white-blue.webp?v=1784535403",
+          "caption": "Petoi Quaddle 桌面四足机器人：4 舵机驱动，支持触控、语音与编程扩展（官方图）"
+        },
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0550/2015/9160/files/quaddle_family_-_three_robots_square.webp?v=1785041630",
+          "caption": "Quaddle 三种配置列队：Builder Plus、Buddy 与 Scout（官方图）"
+        }
+      ],
+      "video": "https://www.youtube.com/watch?v=8U3mROh88vQ",
+      "tags": [
+        "机器人",
+        "AI 硬件",
+        "开源硬件"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "pala-one",
+      "title": "Pala One — 钥匙扣大小的 ESP32-S3 电子纸阅读器",
+      "blurb": "Heltec Wireless Paper 加锂电池和 3D 打印外壳，做成能装 6–10 本小书的指尖电子书。",
+      "intro": "Paul Lagier 的 Pala One 把一块 Heltec Wireless Paper（ESP32-S3FN8、2.13 英寸 250×122 电子纸）与锂电池装进 3D 打印外壳，做成钥匙扣大小的极简阅读器。初版固件围绕单颗实体按键和小屏重排 TXT：浏览器可上传书库、保存书签；8MB 板载 Flash 当时能装约 6–10 本 300 页左右的纯文本。后续开源固件加入文件夹、可调字体、搜索、深睡和 11 种界面语言，GitHub 提供无需工具链的网页刷机；STL/STEP、装配指南等文件在 Ko-fi 以 €4.90 单独出售，Android Authority 估算材料约 $30。",
+      "url": "https://github.com/PaulLagier/pala-one-firmware",
+      "source": "Paul Lagier / GitHub / Android Authority",
+      "price": "材料 ≈ $30 + 文件 €4.90",
+      "cost": "≈ $35–36（$30 材料 + €4.90 文件）",
+      "costNote": "Android Authority 2026-04 报道：作者估算显示板、电池和打印耗材等材料约 $30；STL/装配文件需在 Ko-fi 解锁 €4.90，不含 3D 打印机、工具、运费与税费，属 DIY 估算。",
+      "difficulty": 4,
+      "difficultyNote": "网页刷机已简化，但要把微型屏幕、锂电池和多件式 3D 打印外壳可靠装好，需要焊接/装配、电源与尺寸公差处理能力。",
+      "media": [
+        {
+          "src": "https://www.androidauthority.com/wp-content/uploads/2026/04/tiny-e-reader-.jpg",
+          "caption": "Paul Lagier 制作的 Pala One 超迷你电子纸阅读器，拇指旁可见小屏上重排的英文书页（Android Authority 配图，来源：作者视频）"
+        }
+      ],
+      "video": "https://www.youtube.com/watch?v=49U3f7eV1AI",
+      "tags": [
+        "电子纸",
+        "创客工具",
+        "开源硬件"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "sternwerk",
+      "title": "Sternwerk — 用 ESP32 让呼吸凝成水滴、重启生命游戏的互动装置",
+      "blurb": "Peltier 冷却陨石收集观众呼出的水汽，每一滴落下都以声音放大并重置 Conway 生命游戏。",
+      "intro": "Alvaro Cassinelli 与 Tobias Klein 的互动装置《Sternwerk》获 SIGGRAPH 2026 Art Gallery 的 Best in Show 奖：一块陨石既作为计算散热体，又被 Peltier 热电模块冷却到露点以下，凝结观众呼出的水汽，水滴沿尖端落入下方容器。每滴水落下都会触发被放大的声音并重置正在运行的 Conway 生命游戏，把短暂呼吸、模拟宇宙与深时并置。整套装置由一颗 ESP32 的 M5Stick 控制：读取温湿度、驱动制冷、检测落滴、运行模拟、输出落滴与节拍声（内置扬声器及蓝牙 A2DP 外接音箱），并托管校准网页。",
+      "url": "https://s2026.conference-schedule.org/presentation/?id=artg_187&sess=sess236",
+      "source": "SIGGRAPH 2026 Art Gallery / ACM Digital Library",
+      "price": "",
+      "cost": "未公开；自组硬件粗估 $300–800（不含陨石）",
+      "costNote": "论文与展方未公布 BOM；M5Stick、Peltier 制冷片、电源、温湿度与落滴检测、外壳/支架及加工合计按 $300–800 粗估，真实陨石标本与展陈级加工另计且价格波动很大。",
+      "difficulty": 5,
+      "difficultyNote": "横跨嵌入式、热管理、凝结水滴、物理布展和生成艺术；凝结速度随环境漂移，落滴检测、散热、稳定制冷与声画同步都要实机调校。",
+      "media": [],
+      "video": "",
+      "tags": [
+        "艺术装置",
+        "科学艺术",
+        "互动装置"
+      ],
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "enilinx-tickey",
+      "title": "ENILINX TICKEY — 48 色电子纸胸牌",
+      "blurb": "3.7 吋全彩电子纸、3.8mm 铝壳、NFC 一贴换图，静止不耗电。",
+      "intro": "ENILINX 把 3.7 吋 48 色电子纸做成了 3.8mm 厚的卡片：CNC 铝壳、45g，手机 App 推照片、像素画、待办和天气，NFC 碰一碰就能打开个人主页。官方称 360mAh 电池可刷新 1000 次以上，日常当胸牌能撑两个月；开发者版把存储从 8MB 提到 128MB。",
+      "url": "https://www.kickstarter.com/projects/enilinx/ticket-refresh-it-new-clip-it-on-carry-your-moment",
+      "source": "Kickstarter / CNX Software",
+      "price": "$50 起",
+      "cost": "≈ $50 起（约 ¥360）",
+      "costNote": "KS Special 档 HK$391，含胸牌、腕带和两块面板",
+      "difficulty": 2,
+      "difficultyNote": "成品即用；刷第三方固件需要一点 ESP32-S3 基础",
+      "media": [
+        {
+          "src": "https://www.cnx-software.com/wp-content/uploads/2026/09/TICKEY-ESP32-S3-based-color-e-Paper-badge-with-48-native-colors.jpg",
+          "caption": "TICKEY 的 48 色电子纸屏与可换面板"
+        }
+      ],
+      "video": "",
+      "tags": [
+        "电子纸",
+        "桌面摆件",
+        "开源硬件"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "e-spin",
+      "title": "E-Spin — 指尖陀螺里的 ESP32-C3 开发板",
+      "blurb": "整块 ESP32-C3 开发板塞进指尖陀螺，12 个 GPIO、电池、USB-C 全都有。",
+      "intro": "把完整 ESP32-C3 开发板塞进指尖陀螺：12 个 GPIO 引出、可寻址 LED、板载电池与 USB-C 编程，出厂预装无线骰子、WiFi 扫描器等小项目。转起来既能解压，也能当口袋里的开发板。",
+      "url": "https://www.kickstarter.com/projects/322093471/e-spin",
+      "source": "Kickstarter",
+      "price": "",
+      "cost": "众筹价（以 Kickstarter 为准）",
+      "costNote": "含板载电池；预装项目有安装文档",
+      "difficulty": 3,
+      "difficultyNote": "硬件即用；自己改造要焊排针、写固件",
+      "media": [],
+      "video": "",
+      "tags": [
+        "开发板",
+        "桌面摆件",
+        "开源硬件"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "esp-mosaico",
+      "title": "ESP-Mosaico — 为 Coding Agent 设计的模块化开发板",
+      "blurb": "磁吸拼接、多机连成一片，系统自动识别模块，Agent 直接参与写固件。",
+      "intro": "乐鑫为 Coding Agent 设计的模块化开发板：磁吸拼接、多机连成一条「马赛克」，系统能自动识别模块，Agent 直接参与写固件。官方演示里已经用它拼出 AI 伴侣、3D 游戏和吉他效果器。",
+      "url": "https://www.espressif.com/zh-hans/news/ESP_Mosaico_Release",
+      "source": "Espressif",
+      "price": "",
+      "cost": "官方商城价（按模块数累计）",
+      "costNote": "模块按需购买，整套成本随拼接数量上升",
+      "difficulty": 2,
+      "difficultyNote": "磁吸拼接、自动识别；写应用可让 Agent 代劳",
+      "media": [
+        {
+          "src": "https://aigamehot.com/og/items/zy9ur58yew9419ecsyk6f2ghl.png",
+          "caption": "社区演示：用 Mosaico 拼出的 AI 伴侣与 3D 游戏"
+        }
+      ],
+      "video": "https://www.youtube.com/watch?v=x-ubJL2b5kw",
+      "tags": [
+        "AI 硬件",
+        "开发板"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "esp32-s31",
+      "title": "ESP32-S31 — 双核 RISC-V + Wi-Fi 6",
+      "blurb": "Wi-Fi 6、BT 5.4 LE Audio、802.15.4、以太网和 DVP 摄像头输入，面向边缘 AI 与 HMI。",
+      "intro": "乐鑫下一代双核 RISC-V SoC：Wi-Fi 6、蓝牙 5.4（含 LE Audio）、802.15.4、以太网与 DVP 摄像头输入，主打边缘 AI 与 HMI。2026 年 7 月已量产开售，官方演示里用它跑带屏语音与视觉应用。",
+      "url": "https://www.espressif.com.cn/en/taxonomy/term/704?page=1",
+      "source": "Espressif",
+      "price": "",
+      "cost": "芯片/开发板以官方渠道为准",
+      "costNote": "新芯片，模组价格随量产爬坡",
+      "difficulty": 3,
+      "difficultyNote": "新平台生态还在铺开，资料以官方文档为主",
+      "media": [],
+      "video": "",
+      "tags": [
+        "芯片",
+        "开发板"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "m5stack-stackchan",
+      "title": "StackChan — 社区共创的 AI 桌面机器人",
+      "blurb": "CoreS3 驱动、双轴云台加屏幕表情，固件 JavaScript、外壳可打印、全身可改。",
+      "intro": "M5Stack 与社区共创的开源 AI 桌面机器人，基于 stack-chan 项目：CoreS3（ESP32-S3、16MB Flash、8MB PSRAM）驱动，双轴云台加屏幕表情，固件 JavaScript、外壳可打印、全身可改。Kickstarter 众筹价约 $99。",
+      "url": "https://shop.m5stack.com/blogs/news/stackchan-by-m5stack-now-available-on-kickstarter",
+      "source": "M5Stack",
+      "price": "",
+      "cost": "≈ $99（众筹价）",
+      "costNote": "自制可参考 stack-chan 开源方案，成本更低",
+      "difficulty": 2,
+      "difficultyNote": "成品套件即用；改性格/动作要写 JS MOD",
+      "media": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0056/7689/2250/articles/1_3896deeb-fb02-4c83-9aa6-6a76ae306e7e_1200x1200.png?v=1768387152",
+          "caption": "StackChan 的屏幕表情与双轴云台"
+        }
+      ],
+      "video": "https://youtu.be/fZb_mF08xV0",
+      "tags": [
+        "AI 硬件",
+        "桌面摆件"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "m5stack-stopwatch",
+      "title": "M5Stack StopWatch — 圆屏 AMOLED 交互表",
+      "blurb": "圆形 AMOLED「表达型」界面，HY2.0-4P 与背面扩展，磁吸、挂绳都行。",
+      "intro": "圆屏 AMOLED 的「表达型」交互界面：手表形态、磁吸和挂绳固定，HY2.0-4P 与背面扩展排针方便接传感器。适合做可穿戴控制器、桌面状态屏，社区已经把它做成 Vibe Coding 的实体旋钮。",
+      "url": "https://shop.m5stack.com/blogs/news/m5stack-releases-stopwatch-an-expressive-amoled-interface-for-interactive-projects",
+      "source": "M5Stack",
+      "price": "",
+      "cost": "以 M5Stack 商店价为准",
+      "costNote": "单板 + 扩展件；做产品还要外壳与电池",
+      "difficulty": 2,
+      "difficultyNote": "上手快；做完整产品要处理外壳与功耗",
+      "media": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0056/7689/2250/articles/6fb53c51539b47559cf0d122a832cf63_670fc0c1-4af0-4fe9-ae6b-d5427ee5cbff_1200x1200.png?v=1779436727",
+          "caption": "StopWatch 的圆形 AMOLED 表盘"
+        }
+      ],
+      "video": "https://www.youtube.com/watch?v=Wta_rQDcs74",
+      "tags": [
+        "桌面摆件",
+        "可穿戴"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "m5stack-papermono",
+      "title": "M5Stack PaperMono — 带 NFC 与 LoRa 的电子纸终端",
+      "blurb": "3.97 吋 800×480 触摸墨水屏，内置 NFC 与 LoRa，磁吸上墙。",
+      "intro": "ESP32-S3 电子纸开发终端：3.97 吋 800×480 触摸屏，内置 NFC 与 LoRa，磁吸上墙。适合电子徽章、冰箱购物清单、远程留言和低功耗传感器面板，社区已经用它做了不依赖云端的购物清单。",
+      "url": "https://shop.m5stack.com/blogs/news/m5stack-launches-papermono-a-compact-e-ink-development-terminal-for-connected-projects",
+      "source": "M5Stack",
+      "price": "",
+      "cost": "以 M5Stack 商店价为准",
+      "costNote": "做成联网方案需自建一个小后端",
+      "difficulty": 2,
+      "difficultyNote": "成品即用；做联网同步服务需要后端",
+      "media": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0056/7689/2250/articles/m5stack-paper-mono-news_1200x1200.png?v=1787301484",
+          "caption": "PaperMono 的电子纸正面"
+        }
+      ],
+      "video": "https://www.youtube.com/watch?v=sRlGOgX9KOA",
+      "tags": [
+        "电子纸",
+        "桌面摆件",
+        "智能家居"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "m5stack-corep4x",
+      "title": "M5Stack CoreP4X — 带 2.64 吋触摸屏的 ESP32-P4 控制器",
+      "blurb": "ESP32-P4 双核 RISC-V + 低功耗核，16MB Flash、32MB PSRAM，双麦 AEC、以太网与 IR。",
+      "intro": "基于 Stamp-P4X 的紧凑 IoT 控制器：ESP32-P4NRW32X 双核 RISC-V 加低功耗核、16MB Flash、32MB PSRAM，2.64 吋 480×480 多点触摸屏、双麦 AEC、1W 扬声器、10/100 以太网与 IR 收发，适合带屏网关和语音面板。",
+      "url": "https://shop.m5stack.com/products/m5stack-corep4x-dev-kit-with-2-64-inch-display-esp32-p4",
+      "source": "M5Stack",
+      "price": "",
+      "cost": "以 M5Stack 商店价为准",
+      "costNote": "带屏+音频+网络的一体化方案",
+      "difficulty": 3,
+      "difficultyNote": "外设多，入门要熟悉 P4 的显示与音频栈",
+      "media": [],
+      "video": "",
+      "tags": [
+        "开发板",
+        "智能家居"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "e-candle-144",
+      "title": "电子蜡烛 — 144 颗灯珠的火焰动画",
+      "blurb": "ESP32-C3 + IS31FL3731 驱动 9×14 颗灯珠，火焰动画逼真，也能跑俄罗斯方块。",
+      "intro": "144 颗灯珠（9×14）配 IS31FL3731 驱动、ESP32-C3 主控，火焰动画的亮度和摆动做得像真火；也能切到俄罗斯方块、赛车等动画。桌面摆件、包挂、项链都能当，作者放出了完整制作过程。",
+      "url": "https://www.szlcsc.com/info/16322.html",
+      "source": "立创商城",
+      "price": "",
+      "cost": "BOM ≈ ￥60–100",
+      "costNote": "灯珠 + 驱动 + 主控按散件估算，未含 PCB 与外壳",
+      "difficulty": 3,
+      "difficultyNote": "灯珠多、走线密；外壳需要自己打印或打样",
+      "media": [
+        {
+          "src": "https://alimg.szlcsc.com/upload/public/product/rich/20260129/DE6F49DFCBA42FA7B63E5BA94D73D394.gif",
+          "caption": "144 颗灯珠的火焰动画（动图）"
+        }
+      ],
+      "video": "",
+      "tags": [
+        "桌面摆件",
+        "艺术装置"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ascii-aquarium",
+      "title": "ASCII Aquarium — 小黄屏桌面电子鱼缸",
+      "blurb": "把 ESP32 小黄屏变成 ASCII 风格鱼缸，鱼群、海草、时钟可调，还能导出画面。",
+      "intro": "Cheap Yellow Display（ESP32 小黄屏）的冷门玩法：把屏幕变成 ASCII 风格桌面鱼缸，鱼群、海草、时钟都可调，隐藏菜单里还能改背景色、调角色出现频率，并把当前画面导出成 bitmap。",
+      "url": "https://hackaday.com/2026/05/24/adorable-ascii-aquarium-lives-on-your-desk/",
+      "source": "Hackaday",
+      "price": "",
+      "cost": "≈ ￥60–120",
+      "costNote": "小黄屏 + 外壳，成本主要看屏的尺寸",
+      "difficulty": 2,
+      "difficultyNote": "刷固件即可；改鱼群逻辑要读源码",
+      "media": [
+        {
+          "src": "https://hackaday.com/wp-content/uploads/2026/05/ASCII-aquarium-optimized.gif",
+          "caption": "ASCII 鱼缸的实时画面（动图）"
+        }
+      ],
+      "video": "",
+      "tags": [
+        "桌面摆件",
+        "艺术装置"
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "pico-pal",
+      "title": "Pico Pal — RP2350B + ESP32 双芯复古掌机",
+      "blurb": "RP2350B 主控 + ESP32 协处理器，卡带、蓝牙音频、Wi-Fi 传文件都支持。",
+      "intro": "开发套件与复古掌机合体：RP2350B 主控 + ESP32 协处理器，支持卡带、蓝牙音频、Wi-Fi 传文件。ESP32 在这里负责联网和音频，RP2350 跑游戏，Crowd Supply 项目更新里还在继续加功能。",
+      "url": "https://www.crowdsupply.com/khouly-computers/pico-pal",
+      "source": "Crowd Supply",
+      "price": "",
+      "cost": "众筹价（Crowd Supply）",
+      "costNote": "含主机与卡带槽；卡带另购",
+      "difficulty": 3,
+      "difficultyNote": "成品套件；自己写卡带或移植游戏偏难",
+      "media": [],
+      "video": "",
+      "tags": [
+        "掌机",
+        "开发板"
+      ],
+      "addedAt": "2026-12-13"
+    }
+  ]
+}

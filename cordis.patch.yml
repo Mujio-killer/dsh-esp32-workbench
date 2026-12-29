@@ -1,0 +1,6 @@
+# ESP32 workbench: the Host half serves the bundled data file on a same-origin
+# route; the browser half is loaded from package.json's dsh.client declaration.
+- insert:
+    - id: esp32-workbench
+      name: dsh-esp32-workbench
+      config: {}

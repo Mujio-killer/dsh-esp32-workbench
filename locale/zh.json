@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ESP32 工作台",
+    "description": "左侧栏里的 ESP32 产品与项目画廊：内置 19 个精选条目，卡片展示简介、截图或动图、成本估算、难点评分与视频外链；数据来自插件自带的 data.json，可由用户或 agent 更新。",
+    "detail": "docs/DETAIL.md"
+  }
+}

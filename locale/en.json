@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ESP32 workbench",
+    "description": "A left-sidebar gallery of curated ESP32 hardware projects. Ships with 19 entries showing descriptions, screenshots or animations, cost estimates, difficulty ratings, and video links; data comes from the bundled data.json and can be updated by the user or an agent.",
+    "detail": "docs/DETAIL.md"
+  }
+}
